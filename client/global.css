@@ -1,0 +1,120 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  :root {
+    --background: 258 100% 99%;
+    --foreground: 248 43% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 248 43% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 248 43% 12%;
+
+    --primary: 259 84% 62%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 24 94% 64%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 256 100% 96%;
+    --muted-foreground: 251 20% 42%;
+
+    --accent: 191 81% 88%;
+    --accent-foreground: 196 62% 24%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 252 59% 92%;
+    --input: 252 59% 92%;
+    --ring: 259 84% 62%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 258 72% 96%;
+    --sidebar-foreground: 248 43% 20%;
+    --sidebar-primary: 259 84% 62%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 256 100% 94%;
+    --sidebar-accent-foreground: 248 43% 20%;
+    --sidebar-border: 252 59% 88%;
+    --sidebar-ring: 259 84% 62%;
+  }
+
+  .dark {
+    --background: 247 44% 12%;
+    --foreground: 0 0% 100%;
+
+    --card: 249 43% 18%;
+    --card-foreground: 0 0% 100%;
+
+    --popover: 249 43% 16%;
+    --popover-foreground: 0 0% 100%;
+
+    --primary: 259 84% 70%;
+    --primary-foreground: 248 43% 10%;
+
+    --secondary: 24 94% 64%;
+    --secondary-foreground: 247 100% 97%;
+
+    --muted: 249 33% 22%;
+    --muted-foreground: 259 30% 78%;
+
+    --accent: 191 64% 38%;
+    --accent-foreground: 191 81% 92%;
+
+    --destructive: 0 73% 41%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 249 28% 25%;
+    --input: 249 28% 25%;
+    --ring: 259 84% 70%;
+    --sidebar-background: 248 32% 14%;
+    --sidebar-foreground: 0 0% 100%;
+    --sidebar-primary: 259 84% 70%;
+    --sidebar-primary-foreground: 247 44% 12%;
+    --sidebar-accent: 249 33% 22%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 249 28% 25%;
+    --sidebar-ring: 259 84% 70%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family:
+      "Manrope",
+      system-ui,
+      -apple-system,
+      BlinkMacSystemFont,
+      "Segoe UI",
+      sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Playfair Display", "Times New Roman", serif;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+  }
+}
